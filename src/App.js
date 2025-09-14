@@ -1,23 +1,24 @@
-import logo from './logo.svg';
-import './App.css';
+import React from 'react';
+import Background3D from './components/Background3D';
+import Hero from './components/Hero';
+import AIChatbot from './components/AIChatbot';
+import Skills from './components/Skills';
+import Projects from './components/Projects';
+import ContactForm from './components/ContactForm';
+import Footer from './components/Footer';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="relative min-h-screen">
+      <Background3D />
+      <div className="relative z-10">
+        <Hero />
+        <AIChatbot />
+        <Skills />
+        <Projects />
+        <ContactForm />
+        <Footer />
+      </div>
     </div>
   );
 }
